@@ -1,0 +1,7 @@
+{
+    "name": "server",
+    "version": "1.0.0",
+    "scripts": {
+        "dev": "npx json-server --watch db.json --port 3002"
+    }
+}

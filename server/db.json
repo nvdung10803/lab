@@ -1,0 +1,40 @@
+{
+  "works": [
+    {
+      "id": "1",
+      "level": 1,
+      "worktype": "Frontend",
+      "status": "todo"
+    },
+    {
+      "id": "2",
+      "level": 2,
+      "worktype": "Backend",
+      "status": "in_progress"
+    },
+    {
+      "id": "3",
+      "level": 3,
+      "worktype": "Testing",
+      "status": "done"
+    },
+    {
+      "id": "0238",
+      "level": 6,
+      "worktype": "sadasd",
+      "status": "done"
+    },
+    {
+      "id": "db68",
+      "level": 3,
+      "worktype": "sds",
+      "status": "todo"
+    },
+    {
+      "id": "4227",
+      "level": 2,
+      "worktype": "dsfsdf",
+      "status": "in_progress"
+    }
+  ]
+}
